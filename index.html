@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aroma — Specialty Coffee</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">☕ Aroma</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Est. 2024 · Specialty Coffee</p>
+      <h1 class="hero-title">Every Sip Tells<br /><em>a Story.</em></h1>
+      <p class="hero-sub">Handcrafted brews made with single-origin beans,<br />roasted with love in our local roastery.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-box">
+          <div class="about-img-inner"></div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">12+</span>
+          <span class="badge-txt">Years of<br/>Craft</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">More Than Just Coffee</h2>
+        <p>Aroma was born from a simple obsession — finding the perfect cup. We travel the world sourcing the finest single-origin beans, working directly with farmers who share our passion for quality.</p>
+        <p>From our small-batch roastery to your mug, every step is handled with care, precision, and a deep respect for the craft.</p>
+        <div class="about-stats">
+          <div class="stat"><span>30+</span><p>Bean Origins</p></div>
+          <div class="stat"><span>5K+</span><p>Happy Customers</p></div>
+          <div class="stat"><span>100%</span><p>Ethically Sourced</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MENU ── -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Brew</span>
+        <h2 class="section-title">Our Menu</h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="menu-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="hot">Hot</button>
+        <button class="tab" data-filter="cold">Cold</button>
+        <button class="tab" data-filter="food">Food</button>
+      </div>
+
+      <!-- Menu Cards -->
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card" data-category="hot">
+          <div class="card-icon">☕</div>
+          <div class="card-body">
+            <h3>Espresso</h3>
+            <p>Bold, rich, pure — our classic single shot.</p>
+            <span class="price">$3.50</span>
+          </div>
+          <span class="badge-cat">Hot</span>
+        </div>
+
+        <div class="menu-card" data-category="hot">
+          <div class="card-icon">🫖</div>
+          <div class="card-body">
+            <h3>Cappuccino</h3>
+            <p>Espresso with velvety steamed milk foam.</p>
+            <span class="price">$4.80</span>
+          </div>
+          <span class="badge-cat">Hot</span>
+        </div>
+
+        <div class="menu-card featured" data-category="hot">
+          <div class="card-icon">🍵</div>
+          <div class="card-body">
+            <h3>Flat White</h3>
+            <p>Smooth microfoam over a double ristretto.</p>
+            <span class="price">$5.20</span>
+          </div>
+          <span class="badge-cat">Hot</span>
+          <span class="badge-featured">⭐ Popular</span>
+        </div>
+
+        <div class="menu-card" data-category="cold">
+          <div class="card-icon">🧊</div>
+          <div class="card-body">
+            <h3>Cold Brew</h3>
+            <p>Steeped 18 hours for a silky smooth finish.</p>
+            <span class="price">$5.50</span>
+          </div>
+          <span class="badge-cat">Cold</span>
+        </div>
+
+        <div class="menu-card" data-category="cold">
+          <div class="card-icon">🥤</div>
+          <div class="card-body">
+            <h3>Iced Latte</h3>
+            <p>Espresso, milk, and ice — refreshingly simple.</p>
+            <span class="price">$5.00</span>
+          </div>
+          <span class="badge-cat">Cold</span>
+        </div>
+
+        <div class="menu-card" data-category="cold">
+          <div class="card-icon">🍦</div>
+          <div class="card-body">
+            <h3>Affogato</h3>
+            <p>Hot espresso poured over vanilla gelato.</p>
+            <span class="price">$6.00</span>
+          </div>
+          <span class="badge-cat">Cold</span>
+        </div>
+
+        <div class="menu-card" data-category="food">
+          <div class="card-icon">🥐</div>
+          <div class="card-body">
+            <h3>Butter Croissant</h3>
+            <p>Freshly baked, flaky, golden perfection.</p>
+            <span class="price">$3.20</span>
+          </div>
+          <span class="badge-cat">Food</span>
+        </div>
+
+        <div class="menu-card" data-category="food">
+          <div class="card-icon">🧁</div>
+          <div class="card-body">
+            <h3>Velvet Cupcake</h3>
+            <p>Red velvet with cream cheese frosting.</p>
+            <span class="price">$4.00</span>
+          </div>
+          <span class="badge-cat">Food</span>
+        </div>
+
+        <div class="menu-card" data-category="food">
+          <div class="card-icon">🍞</div>
+          <div class="card-body">
+            <h3>Avocado Toast</h3>
+            <p>Sourdough, smashed avocado, chili flakes.</p>
+            <span class="price">$7.50</span>
+          </div>
+          <span class="badge-cat">Food</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Find Us</span>
+        <h2 class="section-title">Come Say Hello</h2>
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div>
+            <strong>Address</strong>
+            <p>42 Brew Lane, Coffee District<br/>Lahore, Pakistan</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">🕐</span>
+          <div>
+            <strong>Hours</strong>
+            <p>Mon – Fri: 7am – 9pm<br/>Sat – Sun: 8am – 10pm</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <p>+92 300 1234567</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email Address" required />
+          <label for="email">Email Address</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message ✉️</button>
+        <p class="form-success" id="formSuccess">✅ Message sent! We'll get back to you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">☕ Aroma</div>
+      <p class="footer-copy">© 2024 Aroma Coffee. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
